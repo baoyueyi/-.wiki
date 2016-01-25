@@ -1,0 +1,5 @@
+Nous pouvons voir que la FIFA après 16 maintenance des serveurs le 23 Janvier, 2016, le jeu semble toujours ne pas travailler pour de nombreux joueurs <a href=http://it.cheapfifa.com>fifa 16 crediti</a> en ce moment. Nous avons juste essayé de jouer un jeu nous-mêmes mais FIFA 16 Ultimate Team est en baisse avec un <a href=http://it.cheapfifa.com/>http://it.cheapfifa.com/</a> message constant indiquant que 'entrer dans un match a été temporairement désactivée.
+
+Cela est étrange, comme la période de maintenance est maintenant terminé, avec EA se dit même que la FIFA  16 <a href=http://it.cheapfifa.com>crediti fifa 16</a> est de retour et prêt à jouer à nouveau.
+
+Cependant, nous pouvons confirmer que les choses ne sont certainement pas à 100% que nous ne pouvons plus jouer à un jeu en ligne au moment de l'écriture. Il sera frustrant pour beaucoup de joueurs, comme EA font de la publicité d'un tournoi de la Coupe allemande de 6000 encore de personne ne peut jouer pour le moment.
